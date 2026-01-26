@@ -147,8 +147,7 @@ Describe at least one client and one service that could use your Web API. You mu
 </details>
 
 ---
-______________APIN KÄYTTÄJÄT, KÄYTTÄJÄ JA PALVELU JOKA VOISI HYÖDYNTÄÄ TÄTÄ____SIIVOA KUN VALMIS
-:pencil2: *Write your text here*
+:pencil2:
 Let's imagine a service with the sole purpose of connecting two groups of people: freelance workers, and labor seekers. This service would create job postings out of our API data and display them to a publicly available site for labor seekers to use.
 
 A service of this type would benefit greatly from being able to pull data from our API, since that would mean that they do not have to attract their own freelancers;
