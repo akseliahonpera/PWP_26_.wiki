@@ -93,7 +93,7 @@ This section is important because it outlines the concepts that you will later i
 </details>
 
 ---
-
+______________api ja kaavio____SIIVOA KUN VALMIS
 :pencil2: *Write your text here and draw the diagram*
 
 ---
@@ -111,7 +111,7 @@ Describe at least one client and one service that could use your Web API. You mu
 </details>
 
 ---
-
+______________APIN KÄYTTÄJÄT, KÄYTTÄJÄ JA PALVELU JOKA VOISI HYÖDYNTÄÄ TÄTÄ____SIIVOA KUN VALMIS
 :pencil2: *Write your text here*
 
 
