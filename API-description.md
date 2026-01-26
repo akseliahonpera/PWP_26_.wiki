@@ -95,6 +95,32 @@ This section is important because it outlines the concepts that you will later i
 ---
 ______________api ja kaavio____SIIVOA KUN VALMIS
 :pencil2: *Write your text here and draw the diagram*
+Repository contains job listings grouped by industry. 
+Repository contains profiles of registered users.
+
+Profile contains information:
+- Name
+- Address
+- Phone number
+- Email
+- Optional description
+- Owned jobs
+
+Job listing contains information: 
+- Uploader(registered user)
+- Job description
+- Timetable
+- Location
+- Timestamp of posting
+- Category
+
+Registered user has a profile which identify themselves with basic information. 
+Registered user can modify or delete their profile. 
+Registered user can post a job listing, mofidy their job listing or delete it. 
+Registered user can upload more job listings than one.
+
+Client/other service can query job listings by industry category.
+Client/other service can query job listings with additional parameters: relevance, location, availability.
 
 ---
 
