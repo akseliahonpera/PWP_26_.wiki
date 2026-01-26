@@ -60,10 +60,13 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: This web API provides ability to post a job listings to a web service. All listed jobs are accessible through API. From this web service database, clients (primarily being services which advertise job postings) can pull worker data from seamlessly. Jobs are sorted by the desired industry set by the poster, as well as (optionally) experience amount in the field, previous ratings and so on. Jobs are accessible without authorization to all. Only authorized (registered users) can post jobs.
+:pencil2: 
+This web API provides ability to post a job listings to a web service, manage them and retrieve them. Posting requires profile which can be created and managed with the API.
+"Job" in this context means that a person who is profile owner is selling their services. For example a hairdresser named Mike posts their job through the API to the database. Now clients who are searching for a hairdresser service can see the "job" listing by Mike.  
+All listed jobs in related database are accessible through API. From this API clients (primarily being services which advertise job postings) can pull job posting data. Jobs are sorted by the desired industry set by the poster, as well as (optionally) experience amount in the field, previous ratings and so on. Jobs are accessible without authorization to all. Only authorized (registered users) can post jobs.
 
-This API could exist as a part of an job marketplace web service where people can share their entrepreneurship services to other people.
-Independent job marketplaces could use this API to display freelancers and their services, increasing the reach of the users efficiently. They could also use the API to allow users post their own job listings to the marketplace and manage their listing.
+This API could exist as a part of an job marketplace web service where people can share their entrepreneurship services(not sure if this is a correct term) to other people.
+Job marketplaces could use the API to allow users post their own job listings to the marketplace and manage their listing.
 
 
 
@@ -202,7 +205,7 @@ https://vantaa.rekrytointi.com/paikat/index.php?o=A_SJ&list=1
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||Akseli Ahonperä|| 
+|overview, Main concepts and relations|Akseli Ahonperä|6h| 
 ||Tino Marttila|| 
 ||Miro Sirviö|| 
 |||| 
