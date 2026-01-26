@@ -60,7 +60,9 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: *Write your description here* This web API provides ability to post a job listings to a web repository. All jobs that are sent to the repo are shown in the home/list/ page of the service. Jobs are sorted by toimiala set by the poster.  Jobs are accessible without authorization to all. Only authorized(registered users) can post jobs. 
+
+This API could exist as a part of an job marketplace web service where people can share their entrepreneurship services to other people.
 
 ---
 
