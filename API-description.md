@@ -218,7 +218,7 @@ https://vantaa.rekrytointi.com/paikat/index.php?o=A_SJ&list=1
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |overview, Main concepts and relations|Akseli Ahonperä|6h| 
-||Tino Marttila|| 
+|Overview, API consumers |Tino Marttila|4.5h| 
 |planning, related work|Miro Sirviö|5h| 
 |||| 
 |||| 
