@@ -103,11 +103,18 @@ This section is important because it outlines the concepts that you will later i
 API database contains job listings grouped by industry. 
 API database contains profiles of registered users.
 
-Registered user has a profile which identifies themselves with basic information. 
-Registered user can modify or delete their profile. 
-Registered user can post a job listing, modify their job listing or delete it. 
-Registered user can upload more job listings than one.
-Registered user and their posted jobs reference each other by identifier. 
+Registered user is first of the main concepts: 
+- Registered user has a profile which identifies themselves with basic information. 
+- Registered user can modify or delete their profile. 
+- Registered user can post a job listing, modify their job listing or delete it. 
+- Registered user can upload more job listings than one.
+- Registered user and their posted jobs reference each other by identifier. 
+
+Job listing is second of the main concepts:
+- Jobs are created by registered users.
+- Job listing contains information about the service provided by the registered user.
+- As aforementioned, job listing references the registered user in the listing information.
+
 
 Client/other service can query job listings by: industry category, location, availability.
 Job listings are comprised of the data listed below.
