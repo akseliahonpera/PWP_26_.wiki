@@ -99,6 +99,13 @@ This section is important because it outlines the concepts that you will later i
 API database contains job listings grouped by industry. 
 API database contains profiles of registered users.
 
+Registered user has a profile which identify themselves with basic information. 
+Registered user can modify or delete their profile. 
+Registered user can post a job listing, modify their job listing or delete it. 
+Registered user can upload more job listings than one.
+
+Client/other service can query job listings by industry category.
+Client/other service can query job listings with additional parameters: location, availability.
 
 
 Profile contains information:
@@ -119,13 +126,6 @@ Job listing contains information:
 
 <img width="463" height="643" alt="kuva" src="https://github.com/user-attachments/assets/7641e02d-27d7-4970-995a-720e0ce35b59" />
 
-Registered user has a profile which identify themselves with basic information. 
-Registered user can modify or delete their profile. 
-Registered user can post a job listing, mofidy their job listing or delete it. 
-Registered user can upload more job listings than one.
-
-Client/other service can query job listings by industry category.
-Client/other service can query job listings with additional parameters: relevance, location, availability.
 
 ---
 
