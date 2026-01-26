@@ -173,7 +173,20 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+:pencil2: 
+City of Vantaa has a similar REST API, that can be used to fetch jobs based on different parameters, like: field, distance from location, and application period ending date. The API is used in the recruitment system of City of Vantaa. Sample query and response can be seen below.
+
+![apiTest](https://github.com/user-attachments/assets/e0c77f4a-c0a5-4ba7-bd45-6758844311d6)
+
+Job API for City of Vantaa vacancies:
+https://avoindata.suomi.fi/data/en_GB/dataset/vantaan-avoimet-tyopaikat-rajapinta
+
+Sample queries can be found from here: 
+https://gis.vantaa.fi/rajapinnat/tyopaikat
+
+Recruitment system of City of Vantaa:
+https://vantaa.rekrytointi.com/paikat/index.php?o=A_SJ&list=1
+
 
 ---
 
