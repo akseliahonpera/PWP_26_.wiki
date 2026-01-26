@@ -207,6 +207,6 @@ https://vantaa.rekrytointi.com/paikat/index.php?o=A_SJ&list=1
 |:------: |:----------:|:----------------:|
 |overview, Main concepts and relations|Akseli Ahonperä|6h| 
 ||Tino Marttila|| 
-||Miro Sirviö|| 
+|planning, related work|Miro Sirviö|5h| 
 |||| 
 |||| 
