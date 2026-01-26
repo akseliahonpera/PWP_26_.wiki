@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: This web API provides ability to post a job listings to a web service. All jobs that are sent to the repo are shown accessible ny querying with defined paramters. From this web repository database, clients (primarily being services which advertise job postings) can pull worker data from seamlessly. Jobs are sorted by the desired industry set by the poster, as well as (optionally) experience amount in the field, previous ratings and so on. Jobs are accessible without authorization to all. Only authorized (registered users) can post jobs.
+:pencil2: This web API provides ability to post a job listings to a web service. All listed jobs are accessible through API. From this web service database, clients (primarily being services which advertise job postings) can pull worker data from seamlessly. Jobs are sorted by the desired industry set by the poster, as well as (optionally) experience amount in the field, previous ratings and so on. Jobs are accessible without authorization to all. Only authorized (registered users) can post jobs.
 
 This API could exist as a part of an job marketplace web service where people can share their entrepreneurship services to other people.
 Independent job marketplaces could use this API to display freelancers and their services, increasing the reach of the users efficiently.
