@@ -106,8 +106,7 @@ Registered user can post a job listing, modify their job listing or delete it.
 Registered user can upload more job listings than one.
 Registered user and their posted jobs reference each other by identifier. 
 
-Client/other service can query job listings by industry category.
-Client/other service can query job listings with additional parameters: location, availability.
+Client/other service can query job listings by: industry category, location, availability.
 Job listings are comprised of the data listed below.
 
 <img width="476" height="643" alt="kuva" src="https://github.com/user-attachments/assets/9e2e087c-3ed5-486b-ab7e-fe2900f955af" />
