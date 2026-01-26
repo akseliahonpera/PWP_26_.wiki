@@ -161,6 +161,11 @@ Let's imagine a service with the sole purpose of connecting two groups of people
 A service of this type would benefit greatly from being able to pull data from our API, since that would mean that they do not have to attract their own freelancers;
 instead, they get to utilize an already established platform with a userbase. All that is left for the service provider to do is to display the data provided by us in a way they deem satisfactory for their use case.
 
+From the job seekers perspective, this API is a great centralized way to have their details in one place and have them exported elsewhere.
+Another type of feasible service would be a front-end application for editing user- and job details on the database, utilizing our API for access to the mutable, exposed variables that the user is authorized to.
+
+A machine-to-machine example could utilize a client using our API autonomously to refresh the newest job listings and potentially update old ones, keeping the service very up-to-date with the current state of the database data.
+
 
 
 ## Related work
