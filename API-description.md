@@ -60,9 +60,10 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 ______________OVERVIEW____SIIVOA KUN VALMIS
-:pencil2: This web API provides ability to post a job listings to a web repository. All jobs that are sent to the repo are shown in the home/list/ page of the service. Jobs are sorted by toimiala set by the poster.  Jobs are accessible without authorization to all. Only authorized(registered users) can post jobs. 
+:pencil2: This web API provides ability to post a job listings to a web repository. All jobs that are sent to the repo are shown in the home/list/ page of the service. From this web repository database, clients (primarily being services which advertise job postings) can pull worker data from seamlessly. Jobs are sorted by the desired industry set by the poster, as well as (optionally) experience amount in the field, previous ratings and so on. Jobs are accessible without authorization to all. Only authorized (registered users) can post jobs.
 
 This API could exist as a part of an job marketplace web service where people can share their entrepreneurship services to other people.
+Independent job marketplaces could use this API to display freelancers and their services, increasing the reach of the users efficiently.
 
 
 
@@ -99,7 +100,7 @@ This section is important because it outlines the concepts that you will later i
 API database contains job listings grouped by industry. 
 API database contains profiles of registered users.
 
-Registered user has a profile which identify themselves with basic information. 
+Registered user has a profile which identifies themselves with basic information. 
 Registered user can modify or delete their profile. 
 Registered user can post a job listing, modify their job listing or delete it. 
 Registered user can upload more job listings than one.
@@ -144,6 +145,10 @@ Describe at least one client and one service that could use your Web API. You mu
 ---
 ______________APIN KÄYTTÄJÄT, KÄYTTÄJÄ JA PALVELU JOKA VOISI HYÖDYNTÄÄ TÄTÄ____SIIVOA KUN VALMIS
 :pencil2: *Write your text here*
+Let's imagine a service with the sole purpose of connecting two groups of people: freelance workers, and labor seekers. This service would create job postings out of our API data and display them to a publicly available site for labor seekers to use.
+
+A service of this type would benefit greatly from being able to pull data from our API, since that would mean that they do not have to attract their own freelancers;
+instead, they get to utilize an already established platform with a userbase. All that is left for the service provider to do is to display the data provided by us in a way they deem satisfactory for their use case.
 
 
 
