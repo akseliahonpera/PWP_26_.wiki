@@ -95,6 +95,9 @@ This section is important because it outlines the concepts that you will later i
 ---
 ______________api ja kaavio____SIIVOA KUN VALMIS
 :pencil2: *Write your text here and draw the diagram*
+<img width="412" height="595" alt="kuva" src="https://github.com/user-attachments/assets/143f9807-a4a2-4b8d-b8a7-f2d6dd4e33e1" />
+
+
 Repository contains job listings grouped by industry. 
 Repository contains profiles of registered users.
 
