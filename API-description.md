@@ -114,13 +114,17 @@ Job listing is second of the main concepts:
 - Jobs are created by registered users.
 - Job listing contains information about the service provided by the registered user.
 - As aforementioned, job listing references the registered user in the listing information.
+<img width="420" height="543" alt="kuva" src="https://github.com/user-attachments/assets/a2ccf995-a95b-4533-969e-5044db7041b4" />
 
 
 Client/other service can query job listings by: industry category, location, availability.
-Job listings are comprised of the data listed below.
+
+Following graph illustrates the architecture of the API and database.
 
 <img width="476" height="643" alt="kuva" src="https://github.com/user-attachments/assets/9e2e087c-3ed5-486b-ab7e-fe2900f955af" />
 
+
+Profiles and job listings are comprised of the data listed below.
 Profile contains information:
 - Name
 - Address
