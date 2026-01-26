@@ -110,6 +110,9 @@ Client/other service can query job listings by industry category.
 Client/other service can query job listings with additional parameters: location, availability.
 Job listings are comprised of the data listed below.
 
+<img width="463" height="643" alt="kuva" src="https://github.com/user-attachments/assets/7641e02d-27d7-4970-995a-720e0ce35b59" />
+
+
 
 Profile contains information:
 - Name
@@ -128,8 +131,6 @@ Job listing contains information:
 - Availability
 - Category
 - Recommendations
-
-<img width="463" height="643" alt="kuva" src="https://github.com/user-attachments/assets/7641e02d-27d7-4970-995a-720e0ce35b59" />
 
 
 ---
