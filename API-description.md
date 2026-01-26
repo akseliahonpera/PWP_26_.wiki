@@ -107,6 +107,7 @@ Registered user can upload more job listings than one.
 
 Client/other service can query job listings by industry category.
 Client/other service can query job listings with additional parameters: location, availability.
+Job listings are comprised of the data listed below.
 
 
 Profile contains information:
@@ -123,6 +124,7 @@ Job listing contains information:
 - Timetable
 - Location
 - Timestamp of posting
+- Availability
 - Category
 
 <img width="463" height="643" alt="kuva" src="https://github.com/user-attachments/assets/7641e02d-27d7-4970-995a-720e0ce35b59" />
