@@ -117,8 +117,7 @@ Job listing contains information:
 - Timestamp of posting
 - Category
 
-<img width="412" height="595" alt="kuva" src="https://github.com/user-attachments/assets/143f9807-a4a2-4b8d-b8a7-f2d6dd4e33e1" />
-<img width="427" height="600" alt="kuva" src="https://github.com/user-attachments/assets/46492644-8e0c-4396-aca5-27097391e176" />
+<img width="463" height="643" alt="kuva" src="https://github.com/user-attachments/assets/7641e02d-27d7-4970-995a-720e0ce35b59" />
 
 Registered user has a profile which identify themselves with basic information. 
 Registered user can modify or delete their profile. 
