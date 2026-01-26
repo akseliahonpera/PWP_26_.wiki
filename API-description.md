@@ -95,12 +95,11 @@ This section is important because it outlines the concepts that you will later i
 ---
 
 :pencil2: 
-<img width="412" height="595" alt="kuva" src="https://github.com/user-attachments/assets/143f9807-a4a2-4b8d-b8a7-f2d6dd4e33e1" />
-<img width="427" height="600" alt="kuva" src="https://github.com/user-attachments/assets/46492644-8e0c-4396-aca5-27097391e176" />
+
+API database contains job listings grouped by industry. 
+API database contains profiles of registered users.
 
 
-Repository contains job listings grouped by industry. 
-Repository contains profiles of registered users.
 
 Profile contains information:
 - Name
@@ -117,6 +116,9 @@ Job listing contains information:
 - Location
 - Timestamp of posting
 - Category
+
+<img width="412" height="595" alt="kuva" src="https://github.com/user-attachments/assets/143f9807-a4a2-4b8d-b8a7-f2d6dd4e33e1" />
+<img width="427" height="600" alt="kuva" src="https://github.com/user-attachments/assets/46492644-8e0c-4396-aca5-27097391e176" />
 
 Registered user has a profile which identify themselves with basic information. 
 Registered user can modify or delete their profile. 
