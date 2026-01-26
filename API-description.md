@@ -127,6 +127,7 @@ Job listing contains information:
 - Timestamp of posting
 - Availability
 - Category
+- Recommendations
 
 <img width="463" height="643" alt="kuva" src="https://github.com/user-attachments/assets/7641e02d-27d7-4970-995a-720e0ce35b59" />
 
