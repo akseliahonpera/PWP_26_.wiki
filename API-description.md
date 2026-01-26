@@ -59,8 +59,8 @@ A really short version of an overview for the RESTful Web API could be:
 </details>
 
 ---
-______________OVERVIEW____SIIVOA KUN VALMIS
-:pencil2: This web API provides ability to post a job listings to a web repository. All jobs that are sent to the repo are shown in the home/list/ page of the service. From this web repository database, clients (primarily being services which advertise job postings) can pull worker data from seamlessly. Jobs are sorted by the desired industry set by the poster, as well as (optionally) experience amount in the field, previous ratings and so on. Jobs are accessible without authorization to all. Only authorized (registered users) can post jobs.
+
+:pencil2: This web API provides ability to post a job listings to a web service. All jobs that are sent to the repo are shown accessible ny querying with defined paramters. From this web repository database, clients (primarily being services which advertise job postings) can pull worker data from seamlessly. Jobs are sorted by the desired industry set by the poster, as well as (optionally) experience amount in the field, previous ratings and so on. Jobs are accessible without authorization to all. Only authorized (registered users) can post jobs.
 
 This API could exist as a part of an job marketplace web service where people can share their entrepreneurship services to other people.
 Independent job marketplaces could use this API to display freelancers and their services, increasing the reach of the users efficiently.
@@ -104,6 +104,7 @@ Registered user has a profile which identifies themselves with basic information
 Registered user can modify or delete their profile. 
 Registered user can post a job listing, modify their job listing or delete it. 
 Registered user can upload more job listings than one.
+Registered user and their posted jobs reference each other by identifier. 
 
 Client/other service can query job listings by industry category.
 Client/other service can query job listings with additional parameters: location, availability.
