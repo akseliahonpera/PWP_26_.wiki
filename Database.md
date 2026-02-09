@@ -77,14 +77,41 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
+:pencil2: *The table for a profile can have the following structure (table name: Profile)*
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|int|Auto increment||Not nullable, unique, primary_key||
+|username|String|string.len() > 0|Natural language string of the users real name|Not nullable|| 
+|address|String|string.len() > 0|Natural language string of the users home address|Not nullable|| 
+|phone_number|String|string.len() >= 7, valid number format|Integer of the users phone number in the format "040 123 4567"|Not nullable, unique|| 
+|email|String|string.len() > 0, valid email format|Natural language string of the users email address|Not nullable, unique|| 
+|description|String||Natural language string of any details the user wishes to share about themselves|Nullable|| 
+|jobs|||includes all job listings (defined below) that the user owns||db.relationship("JobListing", back_populates="profile", cascade="all, delete")| 
+
+:pencil2: *The table for a job listing can have the following structure (table name: JobListing)* 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id|int|Auto increment||Not nullable, unique, primary_key||
+|uploader|int|Must reference existing profile.id|Identifier of the Profile which created the job listing|Not nullable|db.foreignKey("profile.id")|
+|description|String|string.len() > 0|Natural language string of the job descriptiom|Not nullable|| 
+|timetable|??Which type??||the users available working hours|Not nullable|| 
+|location|String|string.len() > 0|Natural language string of the city/province the job seeker is located at or is seeking employment|Not nullable|| 
+|timestamp|Datetime||Datetime of the time the job listing was created|Not nullable, default=datetime.utcnow|| 
+|availability|??which type??||When the user is available to work (*whats the difference to timetable here?*)|Not nullable|| 
+|category|String|string.len() > 0|Category of the field in which the job posting is for|Nullable|| 
+|recommendations|JSON*||Recommendations left for the user by people who have hired the users services and left feedback|Nullable|| 
+|profile|||Relationship to a the Profile that owns the job listing||db.relationship("Profile", back_populates="jobs")| 
+
+*"recommendations"-attribute uses JSON that stores strings in an array
+example:
+```
+# Ignoring all other attributes for simplicity
+listing1 = JobListing(recommendations=["very good servide", "was happy in the results"])
+```
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
