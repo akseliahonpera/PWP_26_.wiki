@@ -83,7 +83,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|int|Auto increment||Not nullable, unique, primary_key||
-|username|String|string.len() > 0|Natural language string of the users real name|Not nullable|| 
+|username|String|string.len() > 0|Natural language string of the users real name|Not nullable||
+|password|String|string.len() > 0|Free chosen password|Not nullable|| 
 |address|String|string.len() > 0|Natural language string of the users home address|Not nullable|| 
 |phone_number|String|string.len() >= 7, valid number format|Integer of the users phone number in the format "040 123 4567"|Not nullable, unique|| 
 |email|String|string.len() > 0, valid email format|Natural language string of the users email address|Not nullable, unique|| 
