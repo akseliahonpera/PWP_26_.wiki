@@ -165,7 +165,7 @@ listing1 = JobListing(recommendations=["very good servide", "was happy in the re
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |||| 
-|Writing database schema/design|Tino Marttila||
+|Writing database schema/design, diagram|Tino Marttila||
 |||| 
 |||| 
 |||| 
