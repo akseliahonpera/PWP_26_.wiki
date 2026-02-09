@@ -115,6 +115,8 @@ listing1 = JobListing(recommendations=["very good servide", "was happy in the re
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
+![Diagram](image.png)
+
 ---
 
 ## Database implementation
@@ -163,7 +165,7 @@ listing1 = JobListing(recommendations=["very good servide", "was happy in the re
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |||| 
-|||| 
+|Writing database schema/design|Tino Marttila||
 |||| 
 |||| 
 |||| 
