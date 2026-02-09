@@ -108,8 +108,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
-
-![Diagram](image-1.png)
+<img width="1135" height="862" alt="kuva" src="https://github.com/user-attachments/assets/06e458e7-569b-4bbf-9410-151bcbe54735" />
 
 ---
 
@@ -159,7 +158,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |||| 
-|Writing database schema/design, diagram|Tino Marttila|3h|
+|Writing database schema/design, diagram|Tino Marttila||
 |Schema, Diagram, Programming the database functionalities|Akseli Ahonperä|| 
 |Schema, Programmign||Miro Sirviö| 
 |||| 
