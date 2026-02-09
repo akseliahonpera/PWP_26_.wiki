@@ -86,7 +86,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |username|String|string.len() > 0|Natural language string of the users real name|Not nullable||
 |password|String|string.len() > 0|Free chosen password|Not nullable|| 
 |address|String|string.len() > 0|Natural language string of the users home address|Not nullable|| 
-|phone_number|String|string.len() >= 7, valid number format|Integer of the users phone number in the format "040 123 4567"|Not nullable, unique|| 
+|phoneNumber|String|string.len() >= 7, valid number format|Integer of the users phone number in the format "040 123 4567"|Not nullable, unique|| 
 |email|String|string.len() > 0, valid email format|Natural language string of the users email address|Not nullable, unique|| 
 |description|String||Natural language string of any details the user wishes to share about themselves|Nullable|| 
 |jobs|||includes all job listings (defined below) that the user owns||db.relationship("JobListing", back_populates="profile", cascade="all, delete")| 
@@ -97,7 +97,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|int|Auto increment||Not nullable, unique, primary_key||
-|uploader|int|Must reference existing profile.id|Identifier of the Profile which created the job listing|Not nullable|db.foreignKey("profile.id")|
+|userID|int|Must reference existing profile.id|Identifier of the Profile which created the job listing|Not nullable|db.foreignKey("profile.id"), db.relationship("Profile", back_populates="jobs")|
 |description|String|string.len() > 0|Natural language string of the job descriptiom|Not nullable|| 
 |timetable|??Which type??||the users available working hours|Not nullable|| 
 |location|String|string.len() > 0|Natural language string of the city/province the job seeker is located at or is seeking employment|Not nullable|| 
@@ -105,7 +105,6 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |availability|??which type??||When the user is available to work (*whats the difference to timetable here?*)|Not nullable|| 
 |category|String|string.len() > 0|Category of the field in which the job posting is for|Nullable|| 
 |recommendations|JSON*||Recommendations left for the user by people who have hired the users services and left feedback|Nullable|| 
-|profile|||Relationship to a the Profile that owns the job listing||db.relationship("Profile", back_populates="jobs")| 
 
 *"recommendations"-attribute uses JSON that stores strings in an array
 example:
@@ -167,6 +166,6 @@ listing1 = JobListing(recommendations=["very good servide", "was happy in the re
 |:------: |:----------:|:----------------:|
 |||| 
 |Writing database schema/design, diagram|Tino Marttila||
-|||| 
+|Schema, Diagram, Programming the database functionalities|Akseli Ahonperä|| 
 |||| 
 |||| 
