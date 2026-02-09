@@ -158,7 +158,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |||| 
-|Writing database schema/design, diagram|Tino Marttila||
-|Schema, Diagram, Programming the database functionalities|Akseli Ahonperä|| 
+|Writing database schema/design, diagram|Tino Marttila|3h|
+|Schema, Diagram, Programming the database functionalities|Akseli Ahonperä|Glue sniffing 10hrs, productive maybe 4| 
 |Schema, Programmign||Miro Sirviö| 
 |||| 
