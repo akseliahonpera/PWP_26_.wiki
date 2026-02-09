@@ -161,5 +161,5 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |||| 
 |Writing database schema/design, diagram|Tino Marttila||
 |Schema, Diagram, Programming the database functionalities|Akseli Ahonperä|| 
-|||| 
+|Schema, Programmign||Miro Sirviö| 
 |||| 
