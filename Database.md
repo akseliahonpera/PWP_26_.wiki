@@ -109,7 +109,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
-![Diagram](image.png)
+![Diagram](image-1.png)
 
 ---
 
@@ -159,7 +159,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |||| 
-|Writing database schema/design, diagram|Tino Marttila||
+|Writing database schema/design, diagram|Tino Marttila|3h|
 |Schema, Diagram, Programming the database functionalities|Akseli Ahonperä|| 
 |Schema, Programmign||Miro Sirviö| 
 |||| 
