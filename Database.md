@@ -104,6 +104,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |created|Datetime||Datetime of the time the job listing was created|Not nullable, default=datetime.utcnow|| 
 |openingHours|String||User defined string on the typical opening hours|Not nullable|| 
 |category|String|string.len() > 0|Category of the field in which the job posting is for|Nullable|| 
+|Price|String|string.len() > 0|Pricing information for the job, self determined, variable lenght|Nullable|| 
 
 
 
