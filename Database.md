@@ -90,7 +90,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |email|String|string.len() > 0, valid email format|Natural language string of the users email address|Not nullable, unique|| 
 |description|String||Natural language string of any details the user wishes to share about themselves|Nullable|| 
 |jobs|||includes all job listings (defined below) that the user owns||db.relationship("JobListing", back_populates="profile", cascade="all, delete")| 
-
+|created|String||Natural language string of any details the user wishes to share about themselves|Nullable|| 
 :pencil2: *The table for a job listing can have the following structure (table name: JobListing)* 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
@@ -99,19 +99,13 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |id|int|Auto increment||Not nullable, unique, primary_key||
 |userID|int|Must reference existing profile.id|Identifier of the Profile which created the job listing|Not nullable|db.foreignKey("profile.id"), db.relationship("Profile", back_populates="jobs")|
 |description|String|string.len() > 0|Natural language string of the job descriptiom|Not nullable|| 
-|timetable|??Which type??||the users available working hours|Not nullable|| 
+|timetable|String||URI to reservation tool, not available currently but slot held|Null|| 
 |location|String|string.len() > 0|Natural language string of the city/province the job seeker is located at or is seeking employment|Not nullable|| 
-|timestamp|Datetime||Datetime of the time the job listing was created|Not nullable, default=datetime.utcnow|| 
-|availability|??which type??||When the user is available to work (*whats the difference to timetable here?*)|Not nullable|| 
+|created|Datetime||Datetime of the time the job listing was created|Not nullable, default=datetime.utcnow|| 
+|openingHours|String||User defined string on the typical opening hours|Not nullable|| 
 |category|String|string.len() > 0|Category of the field in which the job posting is for|Nullable|| 
-|recommendations|JSON*||Recommendations left for the user by people who have hired the users services and left feedback|Nullable|| 
 
-*"recommendations"-attribute uses JSON that stores strings in an array
-example:
-```
-# Ignoring all other attributes for simplicity
-listing1 = JobListing(recommendations=["very good servide", "was happy in the results"])
-```
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
