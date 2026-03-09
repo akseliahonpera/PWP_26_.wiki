@@ -154,7 +154,76 @@ Explain briefly how your API meets REST principles. Focus specially in presentin
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: <b>Addressability</b>
+
+Each resource is clearly mapped with a good REST style, where each resource is uniquely identifiable by its address. Below is an example of how all and specific jobs (JobItem) are routed (users are stored in the same way):
+
+`"/api/jobs/<job:job>"`
+
+Simple readability, jobs includes all jobs and specific jobs cab be found by the unique "job" parameter.
+
+Same logic applies to each timetable resource in specific jobs:
+
+`"/api/jobs/<job:job>/timetable/<timetable:timetable"`
+
+<b>Uniform interface</b>
+
+All resources are manipulated by only using standard HTTP methods. PATCH method is not used anywhere, leaving only GET, POST, PUT and DELETE. No custom logic is used anywhere, each method for each resource does what one would expect it to do.
+
+One example of each method used below from UserItem, all method instances are very samey for other resources.
+
+```python
+    def get(self, user):
+        return Database.User.serialize(user)
+
+    def put(self, user):
+        if not request.json:
+            raise UnsupportedMediaType
+        try: 
+            validate(request.json, Database.User.json_schema())
+        except ValidationError as e:
+            raise BadRequest(description=str(e))
+        try:
+            Database.update_user(user, request.json)
+        except IntegrityError:
+            raise Conflict(
+                description="Something shitty happened"
+            )
+        return Response(status=204)
+
+    def post(self, user):
+        if not request.json:
+            raise UnsupportedMediaType
+        try: 
+            validate(request.json, Database.User.json_schema())
+        except ValidationError as e:
+            raise BadRequest(description=str(e))
+        try:
+            Database.insertUser(request.json)
+        except IntegrityError:
+            raise Conflict(
+                description="User with name '{username}' already in service".format(
+                    **request.json
+                )
+            )
+        return Response(status=204)
+
+    def delete(self, user):
+        if Database.delete_user(user):
+            return Response(status=204)
+        return Response(status=400)
+```
+
+GET is a simple fetch utilizing the identifiable user item (shocker), PUT and POST check the validity of the request before replacing or creating a new instance of the user, and DELETE deletes.
+Each HTTP method calls the required database method to achieve it's purpose.
+
+<b>Statelessness</b>
+
+Nothing about the session state is saved on the server/database, conforming with the principle. There is no authentication implementation currently, but in the future an authentication token will be required for each function call that requires it.
+
+All required information to process a request is contained within the request itself.
+
+<b>Connectedness</b>
 
 ---
 
