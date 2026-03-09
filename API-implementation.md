@@ -425,7 +425,7 @@ Consulted about structuring of the project, commented in source code. ChatGPT -A
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |writing api, fixing db, etc|Akseli Ahonperä|10| 
-||Tino Marttila|| 
+|database changes, api work, documentation|Tino Marttila|6| 
 ||Miro Sirviö|| 
 |||| 
 
