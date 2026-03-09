@@ -252,8 +252,34 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: 
+```
+##Converters
+class JobConverter(BaseConverter):
 
+    def to_python(self, job_name): # type: ignore #id?
+        job = Database.query_job_object({"job_name":job_name})
+        if job is None:
+            raise NotFound
+        return job
+    
+    def to_url(self, job): # type: ignore
+        return job.job_name
+
+
+class UserConverter(BaseConverter):
+
+    def to_python(self, user_name): # type: ignore #id?
+        user=Database.query_user_object({"username":user_name})
+        if user is None:
+            raise NotFound
+        return user
+
+    def to_url(self, user): # type: ignore
+        print(str(user))
+        return user.username
+
+```
 ---
 
 ### Schema Validation
