@@ -302,8 +302,8 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
-Json schema validation is for job and user json packages. 
+:pencil2: 
+Json schema validation is for job and user json packages. Field validation is in reference to the database datatypes.
 ```
  @staticmethod
     def json_schema():
