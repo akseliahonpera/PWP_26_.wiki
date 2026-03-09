@@ -341,17 +341,17 @@ Explain your authentication scheme here. Describe the authentication requirement
 ---
 
 # Use of AI
-
+Structuring of the project, commented in source code. -Akseli
 ---
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
-
+Consulted about structuring of the project, commented in source code. ChatGPT -Akseli
 ---
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||Akseli Ahonperä|| 
+|writing api, fixing db, etc|Akseli Ahonperä|10| 
 ||Tino Marttila|| 
 ||Miro Sirviö|| 
 |||| 
