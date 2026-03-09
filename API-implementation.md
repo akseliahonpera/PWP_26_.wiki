@@ -426,7 +426,7 @@ Consulted about structuring of the project, commented in source code. ChatGPT -A
 |:------: |:----------:|:----------------:|
 |writing api, fixing db, etc|Akseli Ahonperä|10| 
 |database changes, api work, documentation|Tino Marttila|6| 
-||Miro Sirviö|| 
+|api, testing|Miro Sirviö|6| 
 |||| 
 
 
