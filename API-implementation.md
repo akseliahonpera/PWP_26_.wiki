@@ -318,9 +318,9 @@ Explain your authentication scheme here. Describe the authentication requirement
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+||Akseli Ahonperä|| 
+||Tino Marttila|| 
+||Miro Sirviö|| 
 |||| 
 
 
