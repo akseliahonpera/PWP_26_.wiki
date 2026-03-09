@@ -303,6 +303,79 @@ Write a short description of your JSON schemas, including key decision making fo
 ---
 
 :pencil2: *Write your text here*
+Json schema validation is for job and user json packages. 
+```
+ @staticmethod
+    def json_schema():
+        schema = {
+            "type": "object",
+            "required": ["username", "password","email","address","phone_number","description"]
+        }
+        props = schema["properties"] = {}
+        props["username"] = {
+            "description": "Users unique username",
+            "type": "string"
+        }
+        props["password"] = {
+            "description": "users password, to be hashed by hashing and salting algo",
+            "type": "string"
+        }
+        props["email"] = {
+            "description": "users unique email",
+            "type": "string"
+        }
+        props["address"] = {
+            "description": "users address",
+            "type": "string"
+        }
+        props["phone_number"] = {
+            "description": "users phonenumber",
+            "type": "string"
+        }
+        props["description"] = {
+            "description": "users description, bio",
+            "type": "String"
+        }
+        return schema
+
+@staticmethod
+    def json_schema():
+        schema = {
+            "type": "object",
+            "required": ["user_id", "job_description","location","opening_hours","category","user"]
+        }
+        props = schema["properties"] = {}
+        props["user_id"] = {
+            "description": "Jobs unique uuserID",
+            "type": "string"
+        }
+        props["job_name"] = {
+            "description": "Jobs unique name",
+            "type": "string"
+        }
+        props["job_description"] = {
+            "description": "jobs description",
+            "type": "string"
+        }
+        props["location"] = {
+            "description": "jobs location",
+            "type": "string"
+        }
+        props["opening_hours"] = {
+            "description": "opening_hours",
+            "type": "string"
+        }
+        props["category"] = {
+            "description": "category",
+            "type": "string"
+        }
+        props["user"] = {
+            "description": "user reference object",
+            "type": "object"
+        }
+        return schema
+
+ ```
 
 ---
 
