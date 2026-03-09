@@ -254,6 +254,12 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 :pencil2: 
 ```
+Converters are used to get single job and user objects from database in respective endpoints.  
+
+api.add_resource(JobItem, "/api/jobs/<job:job>")
+api.add_resource(UserItem, "/api/users/<user:user>")
+
+
 ##Converters
 class JobConverter(BaseConverter):
 
