@@ -254,7 +254,7 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 :pencil2: 
 ```
-Converters are used to get single job and user objects from database in respective endpoints.  
+Converters are used to get single job and user objects from database in respective endpoints with GET. Converters to url are used when new row is created to db and the flask needs to build the url to something eg. api/jobs/barbery.
 
 api.add_resource(JobItem, "/api/jobs/<job:job>")
 api.add_resource(UserItem, "/api/users/<user:user>")
