@@ -95,7 +95,7 @@ You must provide an architecture diagram of the system ready for production depl
 
 ---
 
-:pencil2: *Add your diagram here*
+:pencil2: ![alt text](Vainamoinen-diagram.jpg "Diagram")
 
 ---
 
