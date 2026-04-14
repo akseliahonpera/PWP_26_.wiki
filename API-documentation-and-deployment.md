@@ -166,6 +166,6 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Documentation HTTP methods, components, headers etc, fixes and addons to previous milestones (authentication, new resources), deployment to cloud|Tino Marttila|30h| 
-|||| 
-|||| 
+||Miro Sirviö|| 
+|minor fixes to code, mostly parallel work to of miro and tino but really nothing of value|Akseli Ahonperä|10h| 
 |||| 
