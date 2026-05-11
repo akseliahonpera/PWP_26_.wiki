@@ -59,7 +59,10 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+:pencil2: Our application utilizes streamlit to create a simple UI that users can then use to create their own jobs and peruse other users jobs.
+The goal of the application is to serve all required content and tools to upkeep and maintain a service portfolio in a simple, intuitive way, abstracted away from API calls and raw JSON.
+A user might like to use this service to advertise the services they are offering, or to see and hire other services provided by other users.
+The Väinämoinen RESTful API functions as the interface between the employment service database and the UI. In short, all data is fetched and all data is sent through the API to and from the database.
 
 ---
 
