@@ -97,6 +97,7 @@ You must provide an architecture diagram of the system ready for production depl
 ---
 
 :pencil2: ![alt text](Vainamoinen-diagram.jpg "Diagram")
+<img width="757" height="974" alt="kuva" src="https://github.com/user-attachments/assets/7ddd0579-82be-4b0c-97cf-c2269c5d2ca7" />
 
 ---
 
