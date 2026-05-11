@@ -125,8 +125,8 @@ Draw the screen workflow of your client (show the possible screens that you can 
 
 ---
 
-:pencil2: *Add your diagrams here*
-![alt text](Vainamoinen-screen-workflow.pdf "Väinämöinen Screen Workflow")
+:pencil2: 
+![alt text](Vainamoinen-screen-workflow.png "Väinämöinen Screen Workflow")
 
 ## Client implementation
 
