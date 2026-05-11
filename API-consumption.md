@@ -118,7 +118,6 @@ Draw a diagram of the client layout. Students can use any software they want to 
 <bloquote>
 Draw the screen workflow of your client (show the possible screens that you can access from one specific screen, that is a hierarchy of screens)
 
-![alt text](Vainamoinen-screen-workflow.pdf "Väinämöinen Screen Workflow")
 
 </bloquote>
 
@@ -127,6 +126,7 @@ Draw the screen workflow of your client (show the possible screens that you can 
 ---
 
 :pencil2: *Add your diagrams here*
+![alt text](Vainamoinen-screen-workflow.pdf "Väinämöinen Screen Workflow")
 
 ## Client implementation
 
