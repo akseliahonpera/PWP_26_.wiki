@@ -253,7 +253,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||Akseli Ahonperä|| 
+|Studying Nginx, Studying deployment, creating simple map application with vite and openlayers, deploying service to ubuntu server, minor changes to streamlit UI(map)|Akseli Ahonperä|30?| 
 |UI design and frame implementation, developing UI, code cleanup, documentation updates, wiki work, fixes to code delivered to previous deadlines|Tino Marttila|25h| 
 ||Miro Sirviö|| 
 |||| 
