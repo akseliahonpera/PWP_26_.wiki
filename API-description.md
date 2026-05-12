@@ -195,7 +195,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 :pencil2: 
-City of Vantaa has a similar REST API, that can be used to fetch jobs based on different parameters, like: field, distance from location, and application period ending date. The API is used in the recruitment system of City of Vantaa. Sample query and response can be seen below.
+City of Vantaa has a similar REST API, that can be used to fetch jobs based on different parameters, like: field, distance from location, and application period ending date. The API is used in the recruitment system of City of Vantaa. Sample query and response can be seen below. Classification: This API can be classified as REST API. It stateless, it is built around resources and built with the principle that requests (GET, POST, PUT, DELETE) result in same predictive consequences. 
 
 ![apiTest](https://github.com/user-attachments/assets/e0c77f4a-c0a5-4ba7-bd45-6758844311d6)
 
