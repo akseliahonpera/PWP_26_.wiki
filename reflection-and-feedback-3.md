@@ -67,7 +67,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: TODO: *Write here your text*
+:pencil2: I would mainly make some changes in the database level, to make the relations between the models, and the naming and referencing of the models a bit more easier to work with. 
+
+And from there I would continue to improve the upper levels and add more features for the client side to use.
 
 ---
 
@@ -87,7 +89,10 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: TODO: *Write here your text*
+:pencil2: I would have planned more with the end user side in mind, to figure out earlier what kind of functions and features would be useful to implement in the lower levels, to reduce the need to go back and change things later on. 
+
+Also, the importance of comprehensive unit tests came clear in the project, with its' multiple layers. Unit testing is a great way to define how the program should run in different situations, and it is a simple way to figure out where problems might have occured when making changes.
+
 
 ---
 
@@ -108,7 +113,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: TODO: *Write here your text*
+:pencil2: I have not had much previous experience from web development or Linux before the project, so I found the deployment phase to be the most difficult one, and it required keeping up with the materials and following the instructions strictly.
 
 ---
 
@@ -128,7 +133,9 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: TODO: *Write here your text*
+:pencil2: I like that the course gives a wide range to work with, all the way from databases to clients. The course material and project are also split quite well to move through the topics one at a time.
+
+Can't really think about any major improvements, maybe more materials about the deployment phase.
 
 ---
 
