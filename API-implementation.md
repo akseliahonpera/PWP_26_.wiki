@@ -56,11 +56,11 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|user                  |/api/users/<UserItem>|This resource holds user profile resources|get, put, post, delete|yes, not tested|
-|job                   |/api/jobs/<JobItem>|This resource holds users job resources|get, put, post, delete|yes, not tested|
-|users                 |/api/users|This resource holds collection of user profiles|get, post|yes, not tested|
-|jobs                  |/api/jobs|This resource holds users job resources|get, post|yes, not tested|
-|timetable             |/api/jobs/<JobItem>/<TimeTableItem> | This resource holds timetable resources for a specific job | GET, POST, PUT, DELETE |no |
+|user                  |/api/users/<UserItem>|This resource holds user profile resources|get, put, post, delete|yes|
+|job                   |/api/jobs/<JobItem>|This resource holds users job resources|get, put, post, delete|yes|
+|users                 |/api/users|This resource holds collection of user profiles|get, post|yes|
+|jobs                  |/api/jobs|This resource holds users job resources|get, post|yes|
+|timetable             |/api/jobs/<JobItem>/<TimeTableItem> | This resource holds timetable resources for a specific job | GET, POST, PUT, DELETE |yes |
 
 ---
 *note, urls do not display correctly in viewing format*
