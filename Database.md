@@ -79,33 +79,58 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *The table for a profile can have the following structure (table name: Profile)*
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|int|Auto increment||Not nullable, unique, primary_key||
-|username|String|string.len() > 0|Natural language string of the users real name|Not nullable||
-|password|String|string.len() > 0|Free chosen password|Not nullable|| 
-|address|String|string.len() > 0|Natural language string of the users home address|Not nullable|| 
-|phoneNumber|String|string.len() >= 7, valid number format|Integer of the users phone number in the format "040 123 4567"|Not nullable, unique|| 
-|email|String|string.len() > 0, valid email format|Natural language string of the users email address|Not nullable, unique|| 
-|description|String||Natural language string of any details the user wishes to share about themselves|Nullable|| 
-|jobs|||includes all job listings (defined below) that the user owns||db.relationship("JobListing", back_populates="profile", cascade="all, delete")| 
-|created|String||Natural language string of any details the user wishes to share about themselves|Nullable|| 
-:pencil2: *The table for a job listing can have the following structure (table name: JobListing)* 
+User table
+Name | Type | Restrictions | Description | Characteristics | Relations
+-- | -- | -- | -- | -- | --
+Name of the attribute | Attribute type | Values that the type can take | Description of the attribute | Uniqueness, default... | Keys and foreign keys
+id | int | Auto increment |   | Not nullable, unique, primary_key |  
+username | String(32) | string.len() > 0, string.len() ≤ 32 | Unique identifier username chosen by the user | Not nullable, unique |  
+password | String(255) | string.len() > 0, string.len() ≤ 255 | Hashed password string | Not nullable |  
+email | String(63) | string.len() > 0, string.len() ≤ 63, valid email format | Email address of the user | Not nullable |  
+address | String(63) | string.len() > 0, string.len() ≤ 63 | Natural language string of the user's home address | Not nullable |  
+phone_number | String(31) | string.len() ≥ 7, string.len() ≤ 31 | User's phone number | Not nullable |  
+description | Text(255) | string.len() ≤ 255 | Natural language string of any details the user wishes to share about themselves | Not nullable |  
+created | DateTime |   | Datetime of when the user account was created | Not nullable, default=datetime.now |  
+job | Relationship |   | All job listings owned by this user | Cascade all, delete-orphan | db.relationship("Job", cascade="all,delete-orphan", back_populates="user")
+api_key | Relationship |   | API key associated with this user | Single record (uselist=False), cascade all, delete-orphan | db.relationship("ApiKey", back_populates="user", uselist=False, cascade="all,delete-orphan")
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|int|Auto increment||Not nullable, unique, primary_key||
-|userID|int|Must reference existing profile.id|Identifier of the Profile which created the job listing|Not nullable|db.foreignKey("profile.id"), db.relationship("Profile", back_populates="jobs")|
-|description|String|string.len() > 0|Natural language string of the job descriptiom|Not nullable|| 
-|timetable|String||URI to reservation tool, not available currently but slot held|Null|| 
-|location|String|string.len() > 0|Natural language string of the city/province the job seeker is located at or is seeking employment|Not nullable|| 
-|created|Datetime||Datetime of the time the job listing was created|Not nullable, default=datetime.utcnow|| 
-|openingHours|String||User defined string on the typical opening hours|Not nullable|| 
-|category|String|string.len() > 0|Category of the field in which the job posting is for|Nullable|| 
-|Price|String|string.len() > 0|Pricing information for the job, self determined, variable lenght|Nullable|| 
+Job table
+Name | Type | Restrictions | Description | Characteristics | Relations
+-- | -- | -- | -- | -- | --
+Name of the attribute | Attribute type | Values that the type can take | Description of the attribute | Uniqueness, default... | Keys and foreign keys
+id | int | Auto increment |   | Not nullable, unique, primary_key |  
+username | String(32) | Must reference existing User.username | Identifier of the User which created the job listing | Not nullable | db.ForeignKey("User.username", ondelete="CASCADE"), db.relationship("User", back_populates="job")
+job_name | String(63) | string.len() > 0, string.len() ≤ 63 | Name of the job listing | Not nullable, unique |  
+job_description | String(255) | string.len() > 0, string.len() ≤ 255 | Natural language string of the job description | Not nullable |  
+location | String(63) | string.len() > 0, string.len() ≤ 63 | Natural language string of the city/province the job seeker is located at or is seeking employment | Not nullable |  
+latitude | String(31) | string.len() ≤ 31 | Latitude coordinate of the job location | Not nullable |  
+longitude | String(31) | string.len() ≤ 31 | Longitude coordinate of the job location | Not nullable |  
+created | Datetime |   | Datetime of the time the job listing was created | Not nullable, default=datetime.now |  
+opening_hours | String(63) | string.len() ≤ 63 | User defined string on the typical opening hours | Not nullable |  
+category | String(31) | string.len() > 0, string.len() ≤ 31 | Category of the field in which the job posting is for | Not nullable |  
+timetable | Relationship |   | URI/reference to reservation tool, not available currently but slot held | Cascade all, delete-orphan | db.relationship("Timetable", cascade="all,delete-orphan", back_populates="job")
 
+Timetable table
+Name | Type | Restrictions | Description | Characteristics | Relations
+-- | -- | -- | -- | -- | --
+Name of the attribute | Attribute type | Values that the type can take | Description of the attribute | Uniqueness, default... | Keys and foreign keys
+id | int | Auto increment |   | Not nullable, unique, primary_key |  
+job_name | String(63) | Must reference existing Job.job_name | Identifier of the Job this timetable slot belongs to | Not nullable | db.ForeignKey("Job.job_name", ondelete="CASCADE"), db.relationship("Job", back_populates="timetable")
+title | String(63) | string.len() > 0, string.len() ≤ 63 | Title of the timetable slot/resource | Not nullable, unique |  
+start_time | DateTime |   | Start time of the timetable slot | Nullable |  
+end_time | DateTime |   | End time of the timetable slot | Nullable |  
+is_booked | Boolean | True / False | Indicates whether the slot has been booked | Not nullable |  
+created | DateTime |   | Datetime of when the timetable slot was created | Not nullable, default=datetime.now |  
+
+Apikey table
+Name | Type | Restrictions | Description | Characteristics | Relations
+-- | -- | -- | -- | -- | --
+Name of the attribute | Attribute type | Values that the type can take | Description of the attribute | Uniqueness, default... | Keys and foreign keys
+id | int | Auto increment |   | Not nullable, unique, primary_key |  
+key | String(64) | string.len() ≤ 64 | The API key string used for authentication | Not nullable, unique |  
+user_id | int | Must reference existing User.id | Identifier of the User this API key belongs to | Nullable | db.ForeignKey("user.id")
+admin | Boolean | True / False | Indicates whether this API key has admin privileges | default=False |  
+user | Relationship |   | The User associated with this API key | Single record (uselist=False) | db.relationship("User", back_populates="api_key", uselist=False)
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
