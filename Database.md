@@ -134,7 +134,8 @@ user | Relationship |   | The User associated with this API key | Single record
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
-<img width="1135" height="862" alt="kuva" src="https://github.com/user-attachments/assets/06e458e7-569b-4bbf-9410-151bcbe54735" />
+<img width="1440" height="1492" alt="kuva" src="https://github.com/user-attachments/assets/6f8f04e9-d51b-4199-8401-3f4b7f2d4805" />
+
 
 ---
 
@@ -176,7 +177,7 @@ user | Relationship |   | The User associated with this API key | Single record
 
 ---
 
-:pencil: Used chatgpt to create example records for database insertion testing with query "create me python dictionaries for these 2 cases so i can test these inserts etc". Result can be seen from code in database_ORM.py under comment ###chatGPT
+:pencil: Used chatgpt to create example records for database insertion testing with query "create me python dictionaries for these 2 cases so i can test these inserts etc". Result can be seen from code in database_ORM.py under comment ###chatGPT Used Claude-sonnet 4.6 to update ER diagram. 
 
 ---
 
