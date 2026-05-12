@@ -183,7 +183,10 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: Auxiliary service is Vite based map service which is hosted in Nginx. When service is called through Nginx it takes the parameters in URL query ?lon={}&lat={}&label={} 
+and shows the location of this in an Openlayers and Openstreetmap based map. Map is based on https://openlayers.org/doc/quickstart.html and https://openlayers.org/en/latest/examples/icon.html.
+
+Goal of the service is to show users the location of their chosen job on the map. This is to provide knowledge to enhance decision making on whther they want to be customers for the job.
 
 ---
 
