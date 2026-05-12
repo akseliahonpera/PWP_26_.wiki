@@ -83,7 +83,9 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 
-:pencil2: ![alt](Vainamoinen-func-req "Functional requirements")
+:pencil2:
+<img width="531" height="321" alt="Vainamoinen-func-req" src="https://github.com/user-attachments/assets/47ac7844-4a90-437d-9b2d-90b442d1681d" />
+
 
 ---
 
