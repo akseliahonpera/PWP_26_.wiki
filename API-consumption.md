@@ -253,8 +253,8 @@ Provide a diagram that shows how the service communicates with other parts in th
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+||Akseli Ahonperä|| 
+|UI design and frame implementation, developing UI, code cleanup, documentation updates, wiki work, fixes to code delivered to previous deadlines|Tino Marttila|25h| 
+||Miro Sirviö|| 
 |||| 
 |||| 
