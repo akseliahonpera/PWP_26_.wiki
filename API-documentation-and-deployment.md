@@ -68,7 +68,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: https://bradly-nongrounding-jabbingly.ngrok-free.dev/apidocs/
+:pencil2: http://84.250.22.64/apidocs/
 (Admin permission Vainamoinen-Api-Key for some endpoints on this service instance: ECfSsUXyjjA0Uur58RAQ3yzYFMzRQQiIp2dJVyCYu7w)
 
 
