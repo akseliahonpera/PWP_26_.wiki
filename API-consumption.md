@@ -252,7 +252,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 ---
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
-
+Akseli: Used Claude sonnet 4.6 to help configure Nginx. My original thought was to host vite app in different port and just use url of that to show map information in streamlit iframe. But due to something I dont understand it did not work. Claude recommended setting endpoints for proxying the map auxiliary through same port that the streamlit and bare api were using. 
 ---
 
 # Resources allocation
